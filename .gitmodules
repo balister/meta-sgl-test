@@ -4,3 +4,6 @@
 [submodule "openembedded-core"]
 	path = openembedded-core
 	url = https://github.com/openembedded/openembedded-core.git
+[submodule "meta-sgl"]
+	path = meta-sgl
+	url = https://github.com/elisa-tech/meta-sgl.git
