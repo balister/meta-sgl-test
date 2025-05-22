@@ -10,3 +10,10 @@
 	path = meta-sgl
 	url = https://github.com/elisa-tech/meta-sgl.git
 	branch = skeleton_layer
+[submodule "meta-polarfire-soc-yocto-bsp"]
+	path = meta-polarfire-soc-yocto-bsp
+	url = https://github.com/polarfire-soc/meta-polarfire-soc-yocto-bsp.git
+[submodule "meta-openembedded"]
+	path = meta-openembedded
+	url = https://github.com/openembedded/meta-openembedded.git
+	branch = scarthgap
